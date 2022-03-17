@@ -1,6 +1,6 @@
 Here are the third-party libraries used in Dogeray 2.0:
 
-* [CUDA](https://github.com/syoyo/tinygltf) for GPU computing
+* [CUDA](https://developer.nvidia.com/cuda-toolkit) for GPU computing
 * [SDL2](https://www.libsdl.org/) for GUI backend and windows
 * [Imgui](https://github.com/ocornut/imgui) for user interface
 * [Linalg](https://github.com/sgorsten/linalg) for processing GLTF transformations
