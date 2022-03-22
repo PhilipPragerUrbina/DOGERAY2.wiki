@@ -1,4 +1,4 @@
-Here are the third-party libraries used in Dogeray 2.0:
+Here are the third-party libraries used in Dogeray 2:
 
 * [CUDA](https://developer.nvidia.com/cuda-toolkit) for GPU computing
 * [SDL2](https://www.libsdl.org/) for GUI backend and windows
