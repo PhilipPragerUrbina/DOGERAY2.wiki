@@ -1,5 +1,6 @@
 Welcome to the DOGERAY2 wiki!
-![DragonAttenuation](https://user-images.githubusercontent.com/72355251/159749366-c03645fc-6fb7-4939-9603-c418f3bfc37b.jpg)
-![sanford3 glb](https://user-images.githubusercontent.com/72355251/159749398-d8bf853b-78ce-4d14-baab-dd253f59fdbd.jpg)
-![scene gltf](https://user-images.githubusercontent.com/72355251/159749462-a8eb6100-b4de-4b31-af42-f0aa8de185da.jpg)
+
+![sanfoeerd3 glb](https://user-images.githubusercontent.com/72355251/160304847-e101150c-f036-4462-8778-9aebad302987.jpg)
+![emEmsis glb](https://user-images.githubusercontent.com/72355251/160304852-350f48b1-1b20-4d82-9828-0f6893862ba6.jpg)
+![sanfeord3 glb](https://user-images.githubusercontent.com/72355251/160304856-47373686-350d-402c-8678-06191d300eeb.jpg)
 
