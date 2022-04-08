@@ -6,6 +6,7 @@ Here are the third-party libraries used in Dogeray 2:
 * [Imgui](https://github.com/ocornut/imgui) for user interface
 * [Linalg](https://github.com/sgorsten/linalg) for processing GLTF transformations
 * [Tinygltf](https://github.com/syoyo/tinygltf) for opening GLTF 2.0 files
+* [STB_image and STB_image_write](https://github.com/nothings/stb/blob/master/stb_image_write.h) for tinyGLTF and saving images.
 
 Licenses for these libraries are included in their folders.
 
