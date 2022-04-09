@@ -1,0 +1,1 @@
+To add a background just put an image file named "background" in the same directory where you are opening the file from.
