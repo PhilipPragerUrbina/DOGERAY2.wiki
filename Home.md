@@ -1,7 +1,7 @@
 Welcome to the DOGERAY2 wiki!
 Find information on different aspects of the engine here.
 
-# Gallery:
+# Gallery
 ![helmet2 glb_](https://user-images.githubusercontent.com/72355251/161661800-df3f2fca-2034-46a6-b702-e8c6b82af441.jpg)
 ![GearboxAssy (1) glb](https://user-images.githubusercontent.com/72355251/161661814-e9ddb8ae-53cd-4c35-a5b0-3c3e4ce50bd9.jpg)
 ![mogus glb__](https://user-images.githubusercontent.com/72355251/161661828-ebbf0937-c3d9-45fe-9c1b-04a4def6ea04.jpg)
