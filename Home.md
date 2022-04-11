@@ -2,7 +2,7 @@ Welcome to the DOGERAY2 wiki!
 Find information on different aspects of the engine here.
 
 # Gallery
-Here is a larger gallery with the full image sizes. All images were rendered in Dogeray2. The neat gallery in the readme was made with [this](https://felixhayashi.github.io/ReadmeGalleryCreatorForGitHub/) neat tool. Most images were rendered in a few seconds and have about 20-100 samples per pixel.
+Here is a larger gallery with the full image sizes. All images were rendered in Dogeray2. The neat gallery in the readme was made with [this](https://felixhayashi.github.io/ReadmeGalleryCreatorForGitHub/) neat tool. Most images were rendered in ~20 seconds and have about 20-100 samples per pixel.
 
 ![helmet2 glb_](https://user-images.githubusercontent.com/72355251/161661800-df3f2fca-2034-46a6-b702-e8c6b82af441.jpg)
 ![preview](https://user-images.githubusercontent.com/72355251/162583914-f5d01a0f-ec62-4621-9b00-4354cef64201.JPG)
